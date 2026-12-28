@@ -1,26 +1,8 @@
-<!-- YOGVID.OS profile README · github.com/yogvidwankhede -->
+<!-- Profile panel, styled after yogvidwankhede.com/info -->
 
-<table>
-<tr>
-<td width="7%" valign="middle" align="center">
-<a href="https://www.yogvidwankhede.com"><img src="./assets/ic-portfolio.svg?v=1" width="34" alt="Portfolio"/></a>
-<br/><br/>
-<a href="https://www.linkedin.com/in/yogvid-wankhede-149103231/"><img src="./assets/ic-linkedin.svg?v=1" width="34" alt="LinkedIn"/></a>
-<br/><br/>
-<a href="mailto:yogvidwankhede@gmail.com"><img src="./assets/ic-email.svg?v=1" width="34" alt="Email"/></a>
-<br/><br/>
-<a href="https://huggingface.co/yogvidwankhede"><img src="./assets/ic-hf.svg?v=1" width="34" alt="Hugging Face"/></a>
-</td>
-<td width="93%" valign="middle">
-<a href="https://www.yogvidwankhede.com"><img src="./assets/hero-banner.svg?v=9" width="100%" alt="Yogvid Wankhede — AI Engineer · Full-Stack Developer · ML Engineer" /></a>
-</td>
-</tr>
-</table>
+<p align="center"><a href="https://www.yogvidwankhede.com/info.html"><picture><source media="(max-width: 600px)" srcset="./assets/panel-name-mobile.svg?v=2"><img src="./assets/panel-name.svg?v=2" width="60.7143%" align="top" alt="Yogvid Wankhede, AI / ML engineer and builder, St. Louis, USA"></picture></a><a href="https://apara.dev"><picture><source media="(max-width: 600px)" srcset="./assets/panel-founder-mobile.svg?v=2"><img src="./assets/panel-founder.svg?v=2" width="39.2857%" align="top" alt="Founder of Apara: Windows programs on Apple Silicon (apara.dev)"></picture></a><a href="https://www.yogvidwankhede.com/info.html"><picture><source media="(max-width: 600px)" srcset="./assets/panel-about-mobile.svg?v=2"><img src="./assets/panel-about.svg?v=2" width="100.0000%" align="top" alt="I'm an AI/ML engineer. I build LLM pipelines, publish research, and build tools and products in the open. Looking for: Full-time AI/ML engineering roles and research collaborations. Based in the US, open to relocation or remote. Now: Building Apara; AI Training Expert at micro1. Education: M.S. Engineering Data Analytics &amp; Statistics, Washington University in St. Louis · B.Tech. Artificial Intelligence. Research: Published on sign-language recognition and cyber-attack forecasting. Before: Data analyst, graduate research assistant, teaching assistant."></picture></a><a href="https://www.yogvidwankhede.com/info.html"><picture><source media="(max-width: 600px)" srcset="./assets/panel-portfolio-mobile.svg?v=2"><img src="./assets/panel-portfolio.svg?v=2" width="22.1429%" align="top" alt="Portfolio"></picture></a><a href="https://www.linkedin.com/in/yogvidwankhede"><picture><source media="(max-width: 600px)" srcset="./assets/panel-linkedin-mobile.svg?v=2"><img src="./assets/panel-linkedin.svg?v=2" width="18.5714%" align="top" alt="LinkedIn"></picture></a><a href="https://www.yogvidwankhede.com/assets/Yogvid_Wankhede_Resume.pdf"><picture><source media="(max-width: 600px)" srcset="./assets/panel-resume-mobile.svg?v=2"><img src="./assets/panel-resume.svg?v=2" width="18.5714%" align="top" alt="Resume"></picture></a><a href="mailto:yogvidwankhede@gmail.com"><picture><source media="(max-width: 600px)" srcset="./assets/panel-email-mobile.svg?v=2"><img src="./assets/panel-email.svg?v=2" width="18.5714%" align="top" alt="Email"></picture></a><a href="https://huggingface.co/yogvidwankhede"><picture><source media="(max-width: 600px)" srcset="./assets/panel-hf-mobile.svg?v=2"><img src="./assets/panel-hf.svg?v=2" width="22.1429%" align="top" alt="Hugging Face"></picture></a><a href="https://github.com/yogvidwankhede"><img src="https://raw.githubusercontent.com/yogvidwankhede/yogvidwankhede/output/snake-live.svg?c=w6" width="100%" align="top" alt="contribution snake"></a><a href="https://www.yogvidwankhede.com/info.html#contact"><picture><source media="(max-width: 600px)" srcset="./assets/panel-foot-mobile.svg?v=2"><img src="./assets/panel-foot.svg?v=2" width="100.0000%" align="top" alt="yogvidwankhede@gmail.com · Open to full-time AI/ML roles"></picture></a></p>
 
 <div align="center">
-
-
-<img width="100%" alt="contribution snake" src="https://raw.githubusercontent.com/yogvidwankhede/yogvidwankhede/output/snake-live.svg?c=w5" />
 
 <!-- <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=yogvidwankhede&bg_color=0A0F1C&color=22D3EE&line=818CF8&point=34D399&area=true&hide_border=true&hide_title=true" alt="contribution activity graph"/> -->
 

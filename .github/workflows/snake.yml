@@ -16,15 +16,17 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/snake-live.svg?palette=github-dark&color_snake=white
-            dist/snake-live-dark.svg?palette=github-dark&color_snake=white
-      - name: Trim snake (drop progress bar + one-box gap top/bottom)
+            dist/snake-live.svg?color_snake=#ffffff&color_dots=#151a18,#3a403d,#646a66,#949a95,#cdd1cb
+            dist/snake-live-dark.svg?color_snake=#ffffff&color_dots=#151a18,#3a403d,#646a66,#949a95,#cdd1cb
+      - name: Trim snake and set it on the header's black panel
         run: |
           mkdir -p out
           for f in dist/*.svg; do
             sed -e 's/-16 -32 \([0-9]*\) 192/-16 -14 \1 140/' \
                 -e 's/height="192"/height="140"/g' \
-                -e 's#<rect class="u[^>]*/>##g' "$f" > "out/$(basename "$f")"
+                -e 's#<rect class="u[^>]*/>##g' \
+                -e 's|viewBox="-16 -14 880 140" width="880"|viewBox="-31 -14 910 140" width="910"|' \
+                -e 's|<desc>|<rect x="-31" y="-14" width="910" height="140" fill="#080a0a"/><defs><pattern id="gd" patternUnits="userSpaceOnUse" x="-31" y="-14" width="32.5" height="32.5"><path d="M.5 0V32.5M0 .5H32.5" stroke="#f1f3ef" stroke-opacity=".07" fill="none"/></pattern><pattern id="gm" patternUnits="userSpaceOnUse" x="-31" y="-14" width="72.8" height="72.8"><path d="M1.1 0V72.8M0 1.1H72.8" stroke-width="2.2" stroke="#f1f3ef" stroke-opacity=".07" fill="none"/></pattern></defs><style>.gm{display:none}@media (max-width:600px){.gd{display:none}.gm{display:inline}}</style><rect class="gd" x="-31" y="-14" width="910" height="140" fill="url(#gd)"/><rect class="gm" x="-31" y="-14" width="910" height="140" fill="url(#gm)"/><desc>|' "$f" > "out/$(basename "$f")"
           done
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v4
